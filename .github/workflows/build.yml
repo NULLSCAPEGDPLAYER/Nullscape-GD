@@ -8,6 +8,11 @@ jobs:
         target: [Android32, Android64]
     steps:
       - uses: actions/checkout@v4
+      - name: Setup NDK r27c
+        uses: nttld/setup-ndk@v1
+        with:
+          ndk-version: r27c
+          add-to-path: true
       - uses: geode-sdk/build-geode-mod@main
         id: mod
         with:
@@ -16,4 +21,3 @@ jobs:
         with:
           name: Mod-${{ matrix.target }}
           path: ${{ steps.mod.outputs.build-output }}
-          
