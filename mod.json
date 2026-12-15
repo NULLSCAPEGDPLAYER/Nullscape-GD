@@ -1,0 +1,12 @@
+{
+	"geode": "4.0.1",
+	"gd": {
+		"android": "2.2074",
+		"win": "2.2074"
+	},
+	"version": "v1.0.0",
+	"id": "nullscapegdplayer.nullscape",
+	"name": "Nullscape Entities",
+	"developer": "NULLSCAPEGDPLAYER",
+	"description": "Adiciona o Mart, ICBM e Operator do Nullscape nas fases."
+}
